@@ -1,0 +1,396 @@
+:root{
+  --font-size:16px;
+  --color-background: #ffffff;
+  --color-foreground: #1e1e1e;
+  --color-primary: #4B6BFB; /* override to match mockup main purple */
+  --color-primary-dark: #3A5AEB;
+  --color-input-background: #f3f3f5;
+  --color-muted: #6b7280;
+  --radius: 12px;
+}
+
+/* apply base */
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background: var(--color-background); color: var(--color-foreground); }
+
+/* form elements */
+.form-control, .form-select {
+  background: var(--color-input-background);
+  border-radius: calc(var(--radius));
+  border: 1px solid rgba(0,0,0,0.08);
+  height: 44px;
+  padding: 0.5rem 0.85rem;
+  box-shadow: none;
+}
+
+.form-control:focus, .form-select:focus{
+  outline: none;
+  box-shadow: 0 0 0 0.2rem rgba(75,107,251,0.18);
+  border-color: rgba(75,107,251,0.9);
+}
+
+/* button */
+.btn-primary-custom {
+  background: var(--color-primary) !important;
+  border: 1px solid var(--color-primary) !important;
+  color: white !important;
+  border-radius: calc(var(--radius)) !important;
+  height:44px;
+  font-weight:600;
+}
+
+/* small text styles */
+.small.fw-medium { font-weight: 500; }
+
+/* logo square */
+.logo-square { width:64px; height:64px; border-radius: 16px; background: var(--color-primary); display:flex; align-items:center; justify-content:center; }
+.logo-square svg { width:28px; height:28px; color:white; fill:white; }
+
+.login-width {
+    width: 480px;
+    max-width: 90%;
+}
+
+/* Tampilan Select agar mirip mockup Figma AI */
+.custom-select-mockup {
+    background-color: #f3f3f5 !important;   /* warna input mockup */
+    border-radius: 12px !important;         /* rounded-xl */
+    height: 52px !important;                /* sama dengan input lain */
+    padding: 10px 16px !important;
+    border: 1px solid #e5e7eb !important;   /* border halus */
+    appearance: none !important;            /* hilangkan default arrow */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='%23888' stroke-width='2' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    background-size: 16px;
+}
+
+/* Styling dropdown list (option) */
+.custom-select-mockup option {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+/* Hover item sesuai mockup (abu, bukan biru) */
+.custom-select-mockup option:hover,
+.custom-select-mockup option:focus {
+    background-color: #e9ebef !important;
+}
+
+/* Dropdown box shadow */
+select.custom-select-mockup:focus {
+    box-shadow: 0 0 0 3px rgba(75, 107, 251, 0.2);
+}
+
+:root{
+  --font-size:16px;
+  --color-background: #F8F9FB;
+  --color-foreground: #1e1e1e;
+  --color-primary: #4B6BFB;
+  --color-primary-dark: #3A5AEB;
+  --color-input-background: #f3f3f5;
+  --radius: 12px;
+}
+
+/* base */
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background: var(--color-background); color: var(--color-foreground); }
+
+/* card */
+.card-rounded { border-radius: 16px; }
+
+/* inputs */
+.form-control, .form-select {
+  background: var(--color-input-background);
+  border-radius: calc(var(--radius));
+  border: 1px solid rgba(0,0,0,0.08);
+  height: 44px;
+  padding: 0.5rem 0.85rem;
+  box-shadow: none;
+}
+.form-control:focus, .form-select:focus{
+  outline: none;
+  box-shadow: 0 0 0 0.2rem rgba(75,107,251,0.14);
+  border-color: rgba(75,107,251,0.9);
+}
+
+/* buttons */
+.btn-primary {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+.btn-primary:hover { background: var(--color-primary-dark); border-color: var(--color-primary-dark); }
+
+/* small UI */
+.icon-box { width:48px; height:48px; border-radius:12px; display:flex; align-items:center; justify-content:center; }
+.table-card { border-radius:16px; border:1px solid #E5E7EB; overflow:hidden; }
+
+/* action buttons */
+.action-btn { padding:6px; border-radius:8px; border:none; background:transparent; }
+.action-btn:hover { background:#F1F5F9; }
+
+/* login-input previously used (if needed) */
+.login-input { width:480px !important; max-width:100%; }
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 18px;
+    color: #4B5563;
+    text-decoration: none;
+    font-weight: 500;
+    border-radius: 12px;
+    transition: .15s;
+}
+
+.sidebar-link:hover {
+    background: #F3F4F6;
+    color: #111827;
+}
+
+.sidebar-link.active {
+    background: #4B6BFB;
+    color: white !important;
+}
+
+.sidebar-link .icon {
+    width: 20px;
+    height: 20px;
+}
+
+/* === DASHBOARD SUMMARY CARD FIX (MIRIP MOCKUP FIGMA) === */
+
+.dashboard-summary-card {
+    padding: 16px !important;          /* lebih kecil dari p-4 (24px) */
+    border-radius: 16px !important;    /* lebih membulat */
+    border: 1px solid #E5E7EB !important;
+    background: white;
+    height: auto !important;
+}
+
+.dashboard-summary-title {
+    font-size: 14px;
+    color: #6B7280;
+    margin-bottom: 4px !important;     /* lebih rapat */
+}
+
+.dashboard-summary-value {
+    color: #1E1E1E;
+    font-weight: 600;
+    font-size: 20px;
+    margin-bottom: 8px !important;
+}
+
+/* ICON BOX FIX */
+.dashboard-icon-box {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: #ECEBFF !important; /* warna mockup Figma */
+    color: #6C63FF !important;       /* warna icon lucide */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dashboard-icon-box svg {
+    width: 20px;
+    height: 20px;
+    stroke-width: 2;
+}
+
+/* SPACING GRID */
+.dashboard-summary-row {
+    row-gap: 20px;
+}
+
+/* ====== DASHBOARD: Compact Stats Cards (final) ====== */
+
+.dashboard-summary-row { row-gap: 18px; column-gap: 18px; }
+
+/* Card */
+.dashboard-summary-card {
+  background: #ffffff;
+  border: 1px solid #E5E7EB;
+  border-radius: 14px;
+  padding: 14px 16px;       /* compact */
+  height: 110px;            /* compact height */
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  box-shadow: 0 1px 2px rgba(16,24,40,0.03);
+}
+
+/* Title & value */
+.dashboard-summary-title {
+  font-size: 13px;
+  color: #6B7280;
+  margin: 0 0 2px 0;
+  font-weight:500;
+}
+.dashboard-summary-value {
+  font-size: 18px;
+  color: #1E1E1E;
+  font-weight:700;
+  margin: 0;
+}
+
+/* Icon box (32x32) on the right, horizontal layout */
+.dashboard-summary-row .card-row {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+
+/* icon container */
+.dashboard-icon-box {
+  width: 40px;          /* box a little larger to give breathing room */
+  height: 40px;
+  border-radius: 10px;
+  background: #EEF0FF;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-shrink:0;
+}
+
+/* svg inside icon box (thin line style) */
+.dashboard-icon-box svg {
+  width: 32px;
+  height: 32px;
+  stroke: #4B6BFB;
+  fill: none;
+  stroke-width: 1.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* responsive: smaller screens -> reduce padding and height */
+@media (max-width: 576px) {
+  .dashboard-summary-card { padding:12px; height: 100px; }
+  .dashboard-summary-value { font-size:16px; }
+  .dashboard-icon-box { width:36px; height:36px; }
+  .dashboard-icon-box svg { width:28px; height:28px; }
+}
+
+/* --- SIDEBAR MENU --- */
+.sidebar {
+    width: 260px;
+}
+
+/* Link dasar */
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 18px;
+    color: #4B5563;
+    text-decoration: none;
+    font-weight: 500;
+    border-radius: 12px;
+    margin-bottom: 4px;
+    transition: 0.2s;
+}
+
+/* Icon (Lucide SVG) */
+.sidebar-link .icon {
+    width: 18px;
+    height: 18px;
+    stroke-width: 1.8;
+    color: inherit; /* supaya warna mengikuti teks */
+}
+
+/* Hover */
+.sidebar-link:hover {
+    background: #F3F4F6;
+    color: #111827;
+}
+
+/* Active */
+.sidebar-link.active {
+    background: #4B6BFB;
+    color: white !important;
+}
+
+.sidebar-link.active .icon {
+    color: white !important;
+}
+
+/* Logout khusus */
+.sidebar-link.text-danger {
+    margin-top: 25px;
+    color: #DC2626 !important;
+}
+
+.sidebar-link.text-danger:hover {
+    background: #FEE2E2;
+    color: #B91C1C !important;
+}
+
+.sidebar-link.text-danger .icon {
+    color: #DC2626 !important;
+}
+
+/* ===================== SIDEBAR ===================== */
+
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: #ffffff;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 20px;
+    color: #4B5563;
+    font-weight: 500;
+    text-decoration: none;
+    border-radius: 12px;
+    margin: 6px 12px;
+    transition: .15s;
+}
+
+.sidebar-link:hover {
+    background: #F3F4F6;
+    color: #111827;
+}
+
+.sidebar-link.active {
+    background: #4B6BFB;
+    color: #ffffff !important;
+}
+
+.sidebar-link.active svg {
+    stroke: #ffffff;
+}
+
+.sidebar-icon {
+    width: 20px;
+    height: 20px;
+    stroke: currentColor;
+    flex-shrink: 0;
+}
+
+.logo-square {
+    width: 60px;
+    height: 60px;
+    background: #4B6BFB;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.avatar-circle {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #7C83FD;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+}
